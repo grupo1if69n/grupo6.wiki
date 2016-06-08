@@ -14,6 +14,7 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 
 (S1):
 
+
 ----------------------------------------------------------------------------------------------------------
 
 **2. (W)**
@@ -36,6 +37,8 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 (R1): 
 
 (S1):
+
+
 -----------------------------------------------------------------------------------------------------------
 
 **4. (W)**
@@ -47,3 +50,4 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 (R1): 
 
 (S1):
+
