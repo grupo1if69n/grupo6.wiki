@@ -6,13 +6,14 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 
 **1. (W)**
 
-(M):
+(M): Inserir o cálculo total da conta
 
-(D): 
+(D): Verificar se o sistema está calculando corretamente o valor total da conta para todos os itens inseridos
 
-(R1): 
+(R1): O usuário deve informar um novo item a ser inserido na lista de itens consumidos
 
-(S1):
+(S1): O sistema deve apresentar o valor total da conta, que já contém 0 ou mais itens, acrescida do valor do novo item
+
 
 
 ----------------------------------------------------------------------------------------------------------
