@@ -20,13 +20,13 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 
 **2. (W)**
 
-(M):
+(M): Inserir o cálculo de taxas de serviço
 
-(D): 
+(D): Verificar se o sistema está calculando corretamente o valor total da conta para todos os itens inseridos levando em consideração as taxas de serviços
 
-(R1): 
+(R1): O usuário deve informar o valor da taxa (em %)
 
-(S1):
+(S1): O sistema deve apresentar o valor total da conta acrescida da taxa de serviço informada pelo usuário
 
 ----------------------------------------------------------------------------------------------------------
 
