@@ -115,3 +115,20 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 (S1): É esperado que o método "edit(Produto p)" de ProdutoJPAController atualize os dados com sucesso. Para isso ele deve retornar "true". 
 
 ------------------------------------------------------------------------------------------------------------
+**6. (W)**
+
+(M): Excluir um produto 
+
+(D): Verificar se a exclusão de um produto na conta é realizada com êxito.
+
+(R1):
+
+    1. Executar a parte pertinente ao CRUD produto do arquivo "scriptTest.sql";
+    2. Obter a conta de id = 100 criada no banco pelo script;
+    3. Obter os usuários desta conta (dica: ver entidades UsuarioConta e Conta);
+    4. Criar um produto de nome: "TesteDeleteCRUD" e valor = 30.00;
+    5. Atribuir ao produto todos os usuários da conta;
+    6. Excluir do banco de dados a partir do método "destroy(int id)" de ProdutoJPAController passando o ID do produto.
+
+(S1): É esperado que o método "destroy(int id)" de ProdutoJPAController exclua com sucesso o dado. Para isso ele deve retornar "true".
+
