@@ -134,7 +134,7 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 
 ------------------------------------------------------------------------------------------------------------
 
-7. (W)
+**7. (W)**
 
 (M): Consultar um produto 
 
