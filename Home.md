@@ -94,3 +94,22 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 (S1): É esperado que o método "create(Produto p)" de ProdutoJPAController insira com sucesso o dado. Para isso ele deve retornar "true".
 
 ------------------------------------------------------------------------------------------------------------
+
+**5. (W)**
+
+(M): Editar um produto 
+
+(D): Verificar se um produto na conta é atualizado com êxito.
+
+(R1):
+    1. Executar a parte pertinente ao CRUD produto do arquivo "scriptTest.sql";
+    2. Obter a conta de id = 100 criada no banco pelo script;
+    3. Criar um produto de nome: "TesteEditCRUD" e valor = 50.00;
+    5. Atribuir ao produto todos os usuários da conta;
+    6. Persistir no banco de dados a partir do método "create(Produto p)" de ProdutoJPAController.
+    7. Alterar o nome do produto para:"TesteJUnitCRUDEdited" e valor 30.00;
+    8. Persistir no banco de dados a partir do método "edit(Produto p)" de ProdutoJPAController. 
+
+(S1): É esperado que o método "edit(Produto p)" de ProdutoJPAController atualize os dados com sucesso. Para isso ele deve retornar "true". 
+
+------------------------------------------------------------------------------------------------------------
