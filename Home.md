@@ -84,6 +84,7 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 (D): Verificar se a inserção de um produto na conta é realizada com êxito.
 
 (R1):
+
     1. Executar a parte pertinente ao CRUD produto do arquivo "scriptTest.sql";
     2. Obter a conta de id = 100 criada no banco pelo script;
     3. Obter os usuários desta conta (dica: ver entidades UsuarioConta e Conta);
@@ -102,6 +103,7 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 (D): Verificar se um produto na conta é atualizado com êxito.
 
 (R1):
+
     1. Executar a parte pertinente ao CRUD produto do arquivo "scriptTest.sql";
     2. Obter a conta de id = 100 criada no banco pelo script;
     3. Criar um produto de nome: "TesteEditCRUD" e valor = 50.00;
