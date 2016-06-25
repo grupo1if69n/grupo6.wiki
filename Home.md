@@ -38,6 +38,7 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 
 (R1):
 
+
    1. O usuário deverá cadastrar 6 usuários na aplicação.	
    2. O usuário deverá inserir o produto "Porção: Batata Frita";
    3. O usuário deverá inserir todos os usuários para compor a divisão do item;
@@ -54,6 +55,7 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 (S1): o sistema deverá calcular o valor total para cada usuário de acordo com os itens que o mesmo consumiu. Além disso, o sistema deverá gerar uma tela com todos os usuários da mesa e os valores que cada um deverá pagar. Para esse caso, o preço a ser pago para cada usuário deverá ser 19.25.
 
 (R2):
+
 
    1. O usuário deverá cadastrar os usuários com os nomes: "User1", "User2" e "User3"; 		
    2. O usuário deverá inserir o produto "Porção: Batata Frita";
