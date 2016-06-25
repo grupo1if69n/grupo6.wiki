@@ -37,6 +37,7 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 (D): Verificar se o sistema está realizando a divisão do total da conta de acordo com o que cada usuário consumiu.
 
 (R1):
+
    1. O usuário deverá cadastrar 6 usuários na aplicação.	
    2. O usuário deverá inserir o produto "Porção: Batata Frita";
    3. O usuário deverá inserir todos os usuários para compor a divisão do item;
