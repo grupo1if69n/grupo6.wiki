@@ -82,83 +82,13 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 
 **4. (W)**
 
-(M): Inserir um produto 
+(M):  
 
-(D): Verificar se a inserção de um produto na conta é realizada com êxito.
-
-(R1):
-
-    1. Executar a parte pertinente ao CRUD produto do arquivo "scriptTest.sql";
-    2. Obter a conta de id = 100 criada no banco pelo script;
-    3. Obter os usuários desta conta (dica: ver entidades UsuarioConta e Conta);
-    4. Criar um produto de nome: "TesteJUnitCRUD" e valor = 100.00;
-    5. Atribuir ao produto todos os usuários da conta;
-    6. Persistir no banco de dados a partir do método "create(Produto p)" de ProdutoJPAController.
-
-(S1): É esperado que o método "create(Produto p)" de ProdutoJPAController insira com sucesso o dado. Para isso ele deve retornar "true".
-
-------------------------------------------------------------------------------------------------------------
-
-**5. (W)**
-
-(M): Editar um produto 
-
-(D): Verificar se um produto na conta é atualizado com êxito.
+(D): 
 
 (R1):
 
-    1. Executar a parte pertinente ao CRUD produto do arquivo "scriptTest.sql";
-    2. Obter a conta de id = 100 criada no banco pelo script;
-    3. Criar um produto de nome: "TesteEditCRUD" e valor = 50.00;
-    4. Atribuir ao produto todos os usuários da conta;
-    5. Persistir no banco de dados a partir do método "create(Produto p)" de ProdutoJPAController.
-    6. Alterar o nome do produto para:"TesteJUnitCRUDEdited" e valor 30.00;
-    7. Persistir no banco de dados a partir do método "edit(Produto p)" de ProdutoJPAController. 
+ 
 
-(S1): É esperado que o método "edit(Produto p)" de ProdutoJPAController atualize os dados com sucesso. Para isso ele deve retornar "true". 
+(S1): 
 
-------------------------------------------------------------------------------------------------------------
-**6. (W)**
-
-(M): Excluir um produto 
-
-(D): Verificar se a exclusão de um produto na conta é realizada com êxito.
-
-(R1):
-
-    1. Executar a parte pertinente ao CRUD produto do arquivo "scriptTest.sql";
-    2. Obter a conta de id = 100 criada no banco pelo script;
-    3. Obter os usuários desta conta (dica: ver entidades UsuarioConta e Conta);
-    4. Criar um produto de nome: "TesteDeleteCRUD" e valor = 30.00;
-    5. Atribuir ao produto todos os usuários da conta;
-    6. Excluir do banco de dados a partir do método "destroy(int id)" de ProdutoJPAController passando o ID do produto.
-
-(S1): É esperado que o método "destroy(int id)" de ProdutoJPAController exclua com sucesso o dado. Para isso ele deve retornar "true".
-
-------------------------------------------------------------------------------------------------------------
-
-**7. (W)**
-
-(M): Consultar um produto 
-
-(D): Verificar se a consulta de um produto na conta é realizada com êxito.
-
-(R1):
-
-    1. Executar a parte pertinente ao CRUD produto do arquivo "scriptTest.sql";
-    2. Obter a conta de id = 100 criada no banco pelo script;
-    3. Obter os usuários desta conta (dica: ver entidades UsuarioConta e Conta);
-    4. Criar um produto de nome: "TesteConsultaCRUD" e valor = 40.00;
-    5. Atribuir ao produto todos os usuários da conta;
-    6. Buscar no banco de dados a partir do método "find(int id)" de ProdutoJPAController passando o ID do produto.
-
-(S1): É esperado que o método "find(int id)" de ProdutoJPAController retorne com sucesso um objeto. Para isso, sua resposta deve ser diferente de null.
-
-
-(R2):
-
-    1. Executar a parte pertinente ao CRUD produto do arquivo "scriptTest.sql";
-    2. Obter a conta de id = 100 criada no banco pelo script;
-    3. Buscar no banco de dados a partir do método "find(int id)" de ProdutoJPAController passando o ID do produto com o valor de "-1".
-
-(S2): É esperado que o método "find(int id)" de ProdutoJPAController não encontre um objeto na base. Para isso, sua resposta deve ser "null".
