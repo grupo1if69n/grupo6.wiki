@@ -4,33 +4,55 @@ Módulo (M); Descrição (D); Roteiro (R); Resultado esperado (S)
 
 Status: pronto para execução do teste (P) ; aguardar implementação (W)
 
-**1. (P)**
+***1.(P)***
 
-(M): Inserir o cálculo total da conta
+(M): Cálculo funcional da estimativa de custo total (br.calc.CalculoEstimativa).
 
-(D): Verificar se o sistema está calculando corretamente o valor total da conta para todos os itens inseridos
+(D): Verificar se o cálculo da estimativa de custo total está sendo realizado corretamente.
 
-(R1): O usuário deve informar um novo item a ser inserido na lista de itens consumidos
+(R1): Criar um Collection de objetos Conta (br.jpa.entity.Conta) por meio do cenário de teste 2 (método getCenarioTeste2 em teste.cenarios.CenarioTeste) e calcular a estimativa de custo total para este Collection (método calculoEstimativaTotal em br.calc.CalculoEstimativa).
 
-(S1): O sistema deve apresentar o valor total da conta, que já contém 0 ou mais itens, acrescida do valor do novo item
+(S1): A saída esperada é uma média aritmética simples dos valores (double cValor) de cada objeto Conta.
 
+---
 
+***2.(P)***
 
-----------------------------------------------------------------------------------------------------------
+(M): Cálculo funcional da estimativa de custo individual (br.calc.CalculoEstimativa).
 
-**2. (P)**
+(D): Verificar se o cálculo da estimativa de custo individual está sendo realizado corretamente.
 
-(M): Inserir o cálculo de taxas de serviço
+(R1): Criar um Collection de objetos UsuarioConta (br.jpa.entity.UsuarioConta) por meio do cenário de teste 3 (método getCenarioTeste3 em teste.cenarios.CenarioTeste) e calcular a estimativa de custo individual para este Collection (método calculoEstimativaIndividual em br.calc.CalculoEstimativa).
 
-(D): Verificar se o sistema está calculando corretamente o valor total da conta para todos os itens inseridos levando em consideração as taxas de serviços
+(S1): A saída esperada é uma média aritmética simples dos valores (double uCValor) de cada objeto UsuarioConta.
 
-(R1): O usuário deve informar o valor da taxa (em %)
+---
 
-(S1): O sistema deve apresentar o valor total da conta acrescida da taxa de serviço informada pelo usuário
+***3.(P)***
 
-----------------------------------------------------------------------------------------------------------
+(M): Cálculo funcional da taxa de serviço igual (br.calc.TaxaServicoIgual)
 
-**3.(P)** 
+(D): Verificar se o cálculo da taxa de serviço igual está sendo realizado corretamente
+
+(R1): Criar um  objeto de Conta (br.jpa.entity.Conta) por meio do cenário de teste 1 (método getCenarioTeste1 em teste.cenarios.CenarioTeste) e atualizar os valores para este objeto Conta (método atualizarValores em br.calc.TaxaServicoIgual).
+
+(S1): Ao atualizar os valores espera-se que o objeto de Conta seja completado com o valor total da conta e também os valores individuais a serem pagos por cada usuário da conta, todos estes valores já acrescidos da taxa de serviço. Avaliar se a taxa de serviço igual foi aplicada corretamente por meio de dois testes, o primeiro deve verificar se a soma dos valores individuais é igual ao valor total da conta, o segundo deve avaliar se o percentual da taxa de serviço foi aplicado corretamente sobre o valor total da conta.
+
+---
+
+***4.(P)***
+
+(M): Cálculo funcional da taxa de serviço por consumo (br.calc.TaxaServicoPorConsumo)
+
+(D): Verificar se o cálculo da taxa de serviço por consumo está sendo realizado corretamente
+
+(R1): Criar um  objeto de Conta (br.jpa.entity.Conta) por meio do cenário de teste 1 (método getCenarioTeste1 em teste.cenarios.CenarioTeste) e atualizar os valores para este objeto Conta (método atualizarValores em br.calc.TaxaServicoPorConsumo).
+
+(S1): Ao atualizar os valores espera-se que o objeto de Conta seja completado com o valor total da conta e também os valores individuais a serem pagos por cada usuário da conta, todos estes valores já acrescidos da taxa de serviço. Avaliar se a taxa de serviço por consumo foi aplicada corretamente por meio de dois testes, o primeiro deve verificar se a soma dos valores individuais é igual ao valor total da conta, o segundo deve avaliar se o percentual da taxa de serviço foi aplicado corretamente sobre o valor total da conta.
+
+---
+
+**5.(P)** 
 
 (M1): Inserir o cálculo de acordo com o consumo de cada usuário. 
 
@@ -62,32 +84,29 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 	- User 1: 31.16
 	- User 2: 33.91
 	- User 3: 50.42
+----------------------------------------------------------------------------------------------------------
 
+**6. (P)**
+
+(M): Inserir o cálculo total da conta
+
+(D): Verificar se o sistema está calculando corretamente o valor total da conta para todos os itens inseridos
+
+(R1): O usuário deve informar um novo item a ser inserido na lista de itens consumidos
+
+(S1): O sistema deve apresentar o valor total da conta, que já contém 0 ou mais itens, acrescida do valor do novo item
 
 ----------------------------------------------------------------------------------------------------------
 
-***4.(P)***
+**7. (P)**
 
-(M): Cálculo funcional da estimativa de custo total (br.calc.CalculoEstimativa)
+(M): Inserir o cálculo de taxas de serviço
 
-(D): Verificar se o cálculo da estimativa de custo total está sendo realizado corretamente
+(D): Verificar se o sistema está calculando corretamente o valor total da conta para todos os itens inseridos levando em consideração as taxas de serviços
 
-(R1): Criar um Collection de objetos Conta (br.jpa.entity.Conta) por meio do cenário de teste 2 (método getCenarioTeste2 em teste.cenarios.CenarioTeste) e calcular a estimativa de custo total para este Collection (método calculoEstimativaTotal em br.calc.CalculoEstimativa).
+(R1): O usuário deve informar o valor da taxa (em %)
 
-(S1): A saída esperada é uma média aritmética simples dos valores (double cValor) de cada objeto Conta.
+(S1): O sistema deve apresentar o valor total da conta acrescida da taxa de serviço informada pelo usuário
 
----
-
-***5.(P)***
-
-(M): Cálculo funcional da estimativa de custo individual (br.calc.CalculoEstimativa)
-
-(D): Verificar se o cálculo da estimativa de custo individual está sendo realizado corretamente
-
-(R1): Criar um Collection de objetos UsuarioConta (br.jpa.entity.UsuarioConta) por meio do cenário de teste 3 (método getCenarioTeste3 em teste.cenarios.CenarioTeste) e calcular a estimativa de custo individual para este Collection (método calculoEstimativaIndividual em br.calc.CalculoEstimativa).
-
-(S1): A saída esperada é uma média aritmética simples dos valores (double uCValor) de cada objeto UsuarioConta.
-
----
-
+----------------------------------------------------------------------------------------------------------
 
