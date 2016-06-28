@@ -52,7 +52,31 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 
 ---
 
-**5.(P)** 
+***5.(P)***
+
+(M): Cálculo funcional de valor total e valor individual de uma Conta (br.calc.CalculoValores e br.calc.TaxaServicoIgual).
+
+(D): Verificar se o cálculo do valor total é igual a soma de todos os valores individuais.
+
+(R1): Criar um  objeto de Conta (br.jpa.entity.Conta) por meio do cenário de teste 1 (método getCenarioTeste1 em teste.cenarios.CenarioTeste) e calcular o valor total e os valores individuais para este objeto Conta (métodos calculoValorTotal e calculoValorIndividual em br.calc.TaxaServicoIgual).
+
+(S1): Ao atualizar os valores espera-se que o objeto de Conta seja completado com o valor total da conta e também os valores individuais a serem pagos por cada usuário da conta.
+
+---
+
+***6.(P)***
+
+(M): Cálculo funcional da média de gastos do Usuario (br.calc.CalculoMedia).
+
+(D): Verificar se o cálculo da média de gastos do Usuario está sendo realizado corretamente.
+
+(R1): Criar um Collection de objetos UsuarioConta (br.jpa.entity.UsuarioConta) por meio do cenário de teste 3 (método getCenarioTeste3 em teste.cenarios.CenarioTeste) e calcular a média de gastos para este Collection (método calculoMedia em br.calc.CalculoMedia).
+
+(S1): A saída esperada é uma média aritmética simples dos valores (double uCValor) de cada objeto UsuarioConta.
+
+---
+
+**7.(P)** 
 
 (M1): Inserir o cálculo de acordo com o consumo de cada usuário. 
 
@@ -84,29 +108,3 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 	- User 1: 31.16
 	- User 2: 33.91
 	- User 3: 50.42
-----------------------------------------------------------------------------------------------------------
-
-**6. (P)**
-
-(M): Inserir o cálculo total da conta
-
-(D): Verificar se o sistema está calculando corretamente o valor total da conta para todos os itens inseridos
-
-(R1): O usuário deve informar um novo item a ser inserido na lista de itens consumidos
-
-(S1): O sistema deve apresentar o valor total da conta, que já contém 0 ou mais itens, acrescida do valor do novo item
-
-----------------------------------------------------------------------------------------------------------
-
-**7. (P)**
-
-(M): Inserir o cálculo de taxas de serviço
-
-(D): Verificar se o sistema está calculando corretamente o valor total da conta para todos os itens inseridos levando em consideração as taxas de serviços
-
-(R1): O usuário deve informar o valor da taxa (em %)
-
-(S1): O sistema deve apresentar o valor total da conta acrescida da taxa de serviço informada pelo usuário
-
-----------------------------------------------------------------------------------------------------------
-
