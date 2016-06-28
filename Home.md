@@ -78,3 +78,6 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 
 (S1): 
 
+# Cenários de teste:
+**Cenário de teste 1:**
+
