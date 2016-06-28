@@ -4,7 +4,7 @@ Módulo (M); Descrição (D); Roteiro (R); Resultado esperado (S)
 
 Status: pronto para execução do teste (P) ; aguardar implementação (W)
 
-**1. (W)**
+**1. (P)**
 
 (M): Inserir o cálculo total da conta
 
@@ -18,7 +18,7 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 
 ----------------------------------------------------------------------------------------------------------
 
-**2. (W)**
+**2. (P)**
 
 (M): Inserir o cálculo de taxas de serviço
 
