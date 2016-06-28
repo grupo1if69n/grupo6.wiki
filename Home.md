@@ -66,27 +66,28 @@ Status: pronto para execução do teste (P) ; aguardar implementação (W)
 
 ----------------------------------------------------------------------------------------------------------
 
-***4.(W)***
+***4.(P)***
 
-(M):  
+(M): Cálculo funcional da estimativa de custo total (br.calc.CalculoEstimativa)
 
-(D): 
+(D): Verificar se o cálculo da estimativa de custo total está sendo realizado corretamente
 
-(R1):
+(R1): Criar um Collection de objetos Conta (br.jpa.entity.Conta) por meio do cenário de teste 2 (método getCenarioTeste2 em teste.cenarios.CenarioTeste) e calcular a estimativa de custo total para este Collection (método calculoEstimativaTotal em br.calc.CalculoEstimativa).
 
- 
-
-(S1): 
-
-# Cenários de teste:
-**Cenário de teste 1:**
+(S1): A saída esperada é uma média aritmética simples dos valores (double cValor) de cada objeto Conta.
 
 ---
 
-**Cenário de teste 2:**
+***5.(P)***
+
+(M): Cálculo funcional da estimativa de custo individual (br.calc.CalculoEstimativa)
+
+(D): Verificar se o cálculo da estimativa de custo individual está sendo realizado corretamente
+
+(R1): Criar um Collection de objetos UsuarioConta (br.jpa.entity.UsuarioConta) por meio do cenário de teste 3 (método getCenarioTeste3 em teste.cenarios.CenarioTeste) e calcular a estimativa de custo individual para este Collection (método calculoEstimativaIndividual em br.calc.CalculoEstimativa).
+
+(S1): A saída esperada é uma média aritmética simples dos valores (double uCValor) de cada objeto UsuarioConta.
 
 ---
-
-**Cenário de teste 3:**
 
 
